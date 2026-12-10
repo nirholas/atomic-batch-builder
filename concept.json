@@ -2,7 +2,7 @@
   "slug": "atomic-batch-builder",
   "name": "Atomic Batch Builder",
   "kind": "batch",
-  "description": "Compose independent instructions and estimate whether they can land atomically in v1.",
+  "description": "Static browser tool that wraps a list of instruction descriptions (one per line) in a SHA-256 hashed JSON batch marked divisible: false and checks whether it fits one 4,096-byte Solana v1 transaction. Lines are free text; it builds and simulates nothing. Runs locally.",
   "chain": "Solana",
   "transactionVersion": 1,
   "maxTransactionBytes": 4096,

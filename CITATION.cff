@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: If you use this software, please cite it as below.
 title: "atomic-batch-builder"
-abstract: "Compose independent instructions and estimate whether they can land atomically in v1."
+abstract: "Static browser tool that wraps a list of instruction descriptions (one per line) in a SHA-256 hashed JSON batch marked divisible: false and checks whether it fits one 4,096-byte Solana v1 transaction. Lines are free text; it builds and simulates nothing. Runs locally."
 repository-code: "https://github.com/nirholas/atomic-batch-builder"
-url: "https://three.ws"
+url: "https://nirholas.github.io/atomic-batch-builder/"
 authors:
   - name: three.ws
     website: "https://three.ws"

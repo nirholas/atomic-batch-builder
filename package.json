@@ -1,6 +1,27 @@
 {
   "name": "atomic-batch-builder",
   "version": "0.1.0",
+  "description": "Static browser tool that wraps a list of instruction descriptions (one per line) in a SHA-256 hashed JSON batch marked divisible: false and checks whether it fits one 4,096-byte Solana v1 transaction. Lines are free text; it builds and simulates nothing. Runs locally.",
+  "keywords": [
+    "solana",
+    "transaction-v1",
+    "atomic-transactions",
+    "transaction-batching",
+    "sha256",
+    "wallet-standard",
+    "web-crypto",
+    "static-site",
+    "browser-tool"
+  ],
+  "homepage": "https://nirholas.github.io/atomic-batch-builder/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nirholas/atomic-batch-builder.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nirholas/atomic-batch-builder/issues"
+  },
+  "license": "MIT",
   "private": true,
   "type": "module",
   "scripts": {

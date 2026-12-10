@@ -2,7 +2,7 @@
 
 ## Job to be done
 
-Compose independent instructions and estimate whether they can land atomically in v1.
+Wrap a list of planned instruction descriptions (one per line) in a hashed JSON batch marked `divisible: false` and show whether it fits one 4,096-byte Solana transaction v1. Lines are free text; nothing is built or simulated.
 
 ## User flow
 
